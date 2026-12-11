@@ -1,0 +1,77 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b7",
+  "board_x": 240.2,
+  "board_y": -70.0,
+  "clock_start": "03:24:33",
+  "closed": true,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": 1.0,
+  "hand_turn_deg": -122.4,
+  "held": false,
+  "kind": "softgel",
+  "land_mm": 2.0,
+  "lies_deg": 57.6,
+  "long_px": 76.4,
+  "moved_since_survey_mm": 2.8,
+  "named_close": "softgel",
+  "named_survey": "softgel",
+  "note": "closed on nothing",
+  "pick_x": 236.9,
+  "pick_y": -73.9,
+  "pill_id": "20261210-032433",
+  "redness": 2.0,
+  "seconds": 19.5,
+  "setup": "tower on; lamp and room light on; 9 pills left; no re-home; self-calibration; reach-dependent aim; turned-hand offset sign corrected; held limit 1.2 mm; pick height 92.5",
+  "short_px": 46.4,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 3.65,
+   "clock_end": "03:24:37",
+   "pill_xy": [
+    240.2,
+    -70.0
+   ],
+   "kind": "softgel",
+   "turn_to": -122.4
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 3.65,
+   "end_s": 8.02,
+   "clock_end": "03:24:41"
+  },
+  {
+   "step": "lower",
+   "start_s": 8.02,
+   "end_s": 9.38,
+   "clock_end": "03:24:43"
+  },
+  {
+   "step": "close",
+   "start_s": 9.38,
+   "end_s": 10.74,
+   "clock_end": "03:24:44"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 10.74,
+   "end_s": 13.04,
+   "clock_end": "03:24:46",
+   "grip_mm": 1.0,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 13.04,
+   "end_s": 19.54,
+   "clock_end": "03:24:53"
+  }
+ ]
+}

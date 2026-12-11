@@ -1,0 +1,90 @@
+{
+ "pill": {
+  "aim_bias_mm": "[3.5, 2.1]",
+  "aim_fix_mm": "",
+  "batch": "r3-cnn-softgel-grips",
+  "board_x": 250.0,
+  "board_y": -80.1,
+  "clock_start": "22:22:52",
+  "close_cnn_conf": 1.0,
+  "closed": true,
+  "cnn_conf": 1.0,
+  "compartment": "",
+  "deep_mm": 0.0,
+  "delivered": false,
+  "grip_mm": -0.6,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": -36.6,
+  "held": false,
+  "kind": "softgel",
+  "land_mm": 4.1,
+  "lies_deg": -36.6,
+  "long_px": 98.8,
+  "moved_since_survey_mm": 0.4,
+  "named_close": "softgel",
+  "named_close_cnn": "softgel",
+  "named_close_rules": "softgel",
+  "named_cnn": "softgel",
+  "named_survey": "softgel",
+  "namer": "cnn",
+  "note": "closed on nothing",
+  "pick_x": 254.7,
+  "pick_y": -75.0,
+  "pill_id": "20261210-222252",
+  "pill_no": 5,
+  "redness": 3.0,
+  "seconds": 18.0,
+  "setup": "tower on; namer cnn; nudge on; round 3: fresh board of 16 (4 of each), tray emptied; as round 2 (learned namer, 5 closes per pill, nudge on, top camera shadow) except softgel grips taken in turn: across, quick lift, lengthwise, 3 mm deeper",
+  "short_px": 67.5,
+  "slot": "",
+  "softgel_grip": "quick",
+  "try_no": 1
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 5.65,
+   "clock_end": "22:22:58",
+   "pill_xy": [
+    250.0,
+    -80.1
+   ],
+   "kind": "softgel",
+   "turn_to": -36.6
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 5.65,
+   "end_s": 7.77,
+   "clock_end": "22:23:00"
+  },
+  {
+   "step": "lower",
+   "start_s": 7.77,
+   "end_s": 9.12,
+   "clock_end": "22:23:01"
+  },
+  {
+   "step": "close (quick lift)",
+   "start_s": 9.12,
+   "end_s": 9.57,
+   "clock_end": "22:23:02"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 9.57,
+   "end_s": 13.89,
+   "clock_end": "22:23:06",
+   "grip_mm": -0.6,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 13.89,
+   "end_s": 18.03,
+   "clock_end": "22:23:10"
+  }
+ ]
+}

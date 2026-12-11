@@ -1,0 +1,45 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b8",
+  "board_x": 185.7,
+  "board_y": -67.0,
+  "clock_start": "05:29:48",
+  "close_cnn_conf": "",
+  "closed": false,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "red",
+  "land_mm": "",
+  "lies_deg": 85.2,
+  "long_px": 153.0,
+  "moved_since_survey_mm": 1.9,
+  "named_close": "red",
+  "named_close_cnn": "",
+  "named_close_rules": "red",
+  "named_cnn": "",
+  "named_survey": "red",
+  "namer": "rules",
+  "note": "no room for the fingers",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-052948",
+  "redness": 74.0,
+  "seconds": 4.4,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; thinned board; shakedown",
+  "short_px": 74.0,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: no room for the fingers",
+   "start_s": 0.0,
+   "end_s": 4.37,
+   "clock_end": "05:29:53"
+  }
+ ]
+}

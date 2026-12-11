@@ -1,0 +1,94 @@
+{
+ "pill": {
+  "aim_bias_mm": "[4.5, 0.9]",
+  "aim_fix_mm": "",
+  "batch": "r4-cnn-softgel-board",
+  "board_x": 212.1,
+  "board_y": -19.5,
+  "clock_start": "23:35:12",
+  "close_cnn_conf": 1.0,
+  "closed": true,
+  "cnn_conf": 1.0,
+  "compartment": "",
+  "deep_mm": 0.0,
+  "delivered": false,
+  "grip_mm": -0.9,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": -11.9,
+  "held": false,
+  "kind": "softgel",
+  "land_mm": 4.5,
+  "lies_board_deg": -11.9,
+  "lies_deg": 40.5,
+  "long_mm": 10.22,
+  "long_px": 72.5,
+  "moved_since_survey_mm": 3.0,
+  "named_close": "softgel",
+  "named_close_cnn": "softgel",
+  "named_close_rules": "softgel",
+  "named_cnn": "softgel",
+  "named_survey": "softgel",
+  "namer": "cnn",
+  "note": "closed on nothing",
+  "pick_x": 217.3,
+  "pick_y": -13.7,
+  "pick_z_used": 94.5,
+  "pill_id": "20261210-233512",
+  "pill_no": 14,
+  "redness": 1.0,
+  "seconds": 21.6,
+  "setup": "tower on; namer cnn; nudge on; round 4: fresh board of 16 (4 of each), tray emptied; as round 2 (learned namer, 5 closes per pill, nudge on, top camera shadow) except softgels: direction and middle measured on the board from the capsule's own colour; pick height in turn usual / 1.5 mm higher / 0.5 mm lower",
+  "short_mm": 8.13,
+  "short_px": 71.4,
+  "slot": "",
+  "softgel_grip": "board",
+  "try_no": 1
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 7.85,
+   "clock_end": "23:35:20",
+   "pill_xy": [
+    212.2,
+    -19.8
+   ],
+   "kind": "softgel",
+   "turn_to": -11.9
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 7.85,
+   "end_s": 10.17,
+   "clock_end": "23:35:22"
+  },
+  {
+   "step": "lower",
+   "start_s": 10.17,
+   "end_s": 11.78,
+   "clock_end": "23:35:24"
+  },
+  {
+   "step": "close",
+   "start_s": 11.78,
+   "end_s": 13.29,
+   "clock_end": "23:35:25"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 13.29,
+   "end_s": 17.25,
+   "clock_end": "23:35:29",
+   "grip_mm": -0.9,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 17.25,
+   "end_s": 21.6,
+   "clock_end": "23:35:34"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "pill": {
+  "aim_bias_mm": "[1.6, 2.9]",
+  "aim_fix_mm": "[-0.7, -0.8]",
+  "batch": "r2-cnn",
+  "board_x": 189.5,
+  "board_y": 16.9,
+  "clock_start": "20:44:53",
+  "close_cnn_conf": 1.0,
+  "closed": true,
+  "cnn_conf": 1.0,
+  "compartment": "",
+  "deep_mm": 0.0,
+  "delivered": false,
+  "grip_mm": -0.4,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": -33.8,
+  "held": false,
+  "kind": "red",
+  "land_mm": 3.3,
+  "lies_deg": -33.8,
+  "long_px": 139.5,
+  "moved_since_survey_mm": 0.1,
+  "named_close": "red",
+  "named_close_cnn": "red",
+  "named_close_rules": "red",
+  "named_cnn": "red",
+  "named_survey": "red",
+  "namer": "cnn",
+  "note": "closed on nothing",
+  "pick_x": 191.5,
+  "pick_y": 22.3,
+  "pill_id": "20261210-204453",
+  "pill_no": 7,
+  "redness": 80.0,
+  "seconds": 19.3,
+  "setup": "tower on; namer cnn; nudge on; round 2: fresh board of 16 (4 of each), tray emptied; learned namer; retries up to 5 closes per pill; nudge on; top camera shadow look",
+  "short_px": 68.5,
+  "slot": "",
+  "try_no": 1
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 3.6,
+   "clock_end": "20:44:56",
+   "pill_xy": [
+    189.5,
+    16.9
+   ],
+   "kind": "red",
+   "turn_to": -33.8
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 3.6,
+   "end_s": 5.64,
+   "clock_end": "20:44:58"
+  },
+  {
+   "step": "aim check on red",
+   "start_s": 5.64,
+   "end_s": 7.51,
+   "clock_end": "20:45:00",
+   "correction_mm": [
+    -0.7,
+    -0.8
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 7.51,
+   "end_s": 9.08,
+   "clock_end": "20:45:02"
+  },
+  {
+   "step": "close",
+   "start_s": 9.08,
+   "end_s": 10.39,
+   "clock_end": "20:45:03"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 10.39,
+   "end_s": 14.88,
+   "clock_end": "20:45:08",
+   "grip_mm": -0.4,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 14.88,
+   "end_s": 19.26,
+   "clock_end": "20:45:12"
+  }
+ ]
+}

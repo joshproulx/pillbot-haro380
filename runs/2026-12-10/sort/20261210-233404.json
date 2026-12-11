@@ -1,0 +1,134 @@
+{
+ "pill": {
+  "aim_bias_mm": "[3.7, 1.8]",
+  "aim_fix_mm": "[1.8, 3.1]",
+  "batch": "r4-cnn-softgel-board",
+  "board_x": 216.2,
+  "board_y": 7.2,
+  "clock_start": "23:34:04",
+  "close_cnn_conf": 1.0,
+  "closed": true,
+  "cnn_conf": 1.0,
+  "compartment": "tan",
+  "deep_mm": 0.0,
+  "delivered": true,
+  "grip_mm": 4.6,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": -70.9,
+  "held": true,
+  "kind": "tan",
+  "land_mm": 4.1,
+  "lies_board_deg": "",
+  "lies_deg": -70.9,
+  "long_px": 193.3,
+  "moved_since_survey_mm": 3.6,
+  "named_close": "tan",
+  "named_close_cnn": "tan",
+  "named_close_rules": "tan",
+  "named_cnn": "tan",
+  "named_survey": "tan",
+  "namer": "cnn",
+  "note": "",
+  "pick_x": 222.0,
+  "pick_y": 12.0,
+  "pick_z_used": 94.5,
+  "pill_id": "20261210-233404",
+  "pill_no": 5,
+  "redness": 11.0,
+  "seconds": 28.5,
+  "setup": "tower on; namer cnn; nudge on; round 4: fresh board of 16 (4 of each), tray emptied; as round 2 (learned namer, 5 closes per pill, nudge on, top camera shadow) except softgels: direction and middle measured on the board from the capsule's own colour; pick height in turn usual / 1.5 mm higher / 0.5 mm lower",
+  "short_px": 91.1,
+  "slot": 2,
+  "softgel_grip": "",
+  "try_no": 1
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 5.38,
+   "clock_end": "23:34:09",
+   "pill_xy": [
+    216.2,
+    7.2
+   ],
+   "kind": "tan",
+   "turn_to": -70.9
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 5.38,
+   "end_s": 7.9,
+   "clock_end": "23:34:12"
+  },
+  {
+   "step": "aim check on tan",
+   "start_s": 7.9,
+   "end_s": 9.7,
+   "clock_end": "23:34:13",
+   "correction_mm": [
+    1.8,
+    3.1
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 9.7,
+   "end_s": 11.05,
+   "clock_end": "23:34:15"
+  },
+  {
+   "step": "close",
+   "start_s": 11.05,
+   "end_s": 12.37,
+   "clock_end": "23:34:16"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 12.37,
+   "end_s": 17.39,
+   "clock_end": "23:34:21",
+   "grip_mm": 4.6,
+   "held": true
+  },
+  {
+   "step": "grip reading at travel height (record only)",
+   "start_s": 17.39,
+   "end_s": 17.39,
+   "clock_end": "",
+   "grip_mm": 4.4
+  },
+  {
+   "step": "rise",
+   "start_s": 17.39,
+   "end_s": 19.2,
+   "clock_end": "23:34:23"
+  },
+  {
+   "step": "carry",
+   "start_s": 19.2,
+   "end_s": 24.14,
+   "clock_end": "23:34:28"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 24.14,
+   "end_s": 25.97,
+   "clock_end": "23:34:30",
+   "grip_mm": 4.9
+  },
+  {
+   "step": "release",
+   "start_s": 25.97,
+   "end_s": 26.81,
+   "clock_end": "23:34:31"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 26.81,
+   "end_s": 28.53,
+   "clock_end": "23:34:32"
+  }
+ ]
+}

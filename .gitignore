@@ -1,0 +1,14 @@
+timelapse/
+__pycache__/
+for-dad/
+Pill sorter guide.md
+.DS_Store
+
+# Never commit: the login key for the Jetson (keep it on this computer only)
+login/haro-bench-key
+login/haro-bench-key.pub
+# Chat transcripts (contain private details) and local tool settings
+sessions/
+.claude/
+# Too big for GitHub (over 100 MB); the pictures inside are already in views/ and runs/
+ml/*.zip

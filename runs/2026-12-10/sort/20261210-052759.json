@@ -1,0 +1,118 @@
+{
+ "pill": {
+  "aim_fix_mm": "[5.2, 0.2]",
+  "batch": "b8",
+  "board_x": 217.3,
+  "board_y": 72.7,
+  "clock_start": "05:27:59",
+  "close_cnn_conf": "",
+  "closed": true,
+  "cnn_conf": "",
+  "compartment": "red",
+  "delivered": true,
+  "grip_mm": 5.6,
+  "hand_turn_deg": -8.6,
+  "held": true,
+  "kind": "red",
+  "land_mm": 0.0,
+  "lies_deg": -8.6,
+  "long_px": 141.4,
+  "moved_since_survey_mm": 5.0,
+  "named_close": "red",
+  "named_close_cnn": "",
+  "named_close_rules": "red",
+  "named_cnn": "",
+  "named_survey": "red",
+  "namer": "rules",
+  "note": "",
+  "pick_x": 221.6,
+  "pick_y": 79.0,
+  "pill_id": "20261210-052759",
+  "redness": 79.0,
+  "seconds": 21.6,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; thinned board; shakedown",
+  "short_px": 69.1,
+  "slot": 3
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 3.61,
+   "clock_end": "05:28:02",
+   "pill_xy": [
+    217.3,
+    72.7
+   ],
+   "kind": "red",
+   "turn_to": -8.6
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 3.61,
+   "end_s": 5.88,
+   "clock_end": "05:28:05"
+  },
+  {
+   "step": "aim check on red",
+   "start_s": 5.88,
+   "end_s": 7.74,
+   "clock_end": "05:28:07",
+   "correction_mm": [
+    5.2,
+    0.2
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 7.74,
+   "end_s": 9.02,
+   "clock_end": "05:28:08"
+  },
+  {
+   "step": "close",
+   "start_s": 9.02,
+   "end_s": 10.33,
+   "clock_end": "05:28:09"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 10.33,
+   "end_s": 12.51,
+   "clock_end": "05:28:11",
+   "grip_mm": 5.6,
+   "held": true
+  },
+  {
+   "step": "rise",
+   "start_s": 12.51,
+   "end_s": 14.1,
+   "clock_end": "05:28:13"
+  },
+  {
+   "step": "carry",
+   "start_s": 14.1,
+   "end_s": 17.18,
+   "clock_end": "05:28:16"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 17.18,
+   "end_s": 18.98,
+   "clock_end": "05:28:18",
+   "grip_mm": 4.3
+  },
+  {
+   "step": "release",
+   "start_s": 18.98,
+   "end_s": 19.82,
+   "clock_end": "05:28:19"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 19.82,
+   "end_s": 21.61,
+   "clock_end": "05:28:20"
+  }
+ ]
+}

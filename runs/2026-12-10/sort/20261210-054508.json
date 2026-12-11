@@ -1,0 +1,45 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b11",
+  "board_x": 186.5,
+  "board_y": -95.9,
+  "clock_start": "05:45:08",
+  "close_cnn_conf": "",
+  "closed": false,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "softgel",
+  "land_mm": "",
+  "lies_deg": -76.2,
+  "long_px": 102.9,
+  "moved_since_survey_mm": 1.6,
+  "named_close": "softgel",
+  "named_close_cnn": "",
+  "named_close_rules": "softgel",
+  "named_cnn": "",
+  "named_survey": "softgel",
+  "namer": "rules",
+  "note": "too near the tower pole",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-054508",
+  "redness": 4.0,
+  "seconds": 5.2,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; pills left from b10; lift reading decides; softgel offset",
+  "short_px": 75.0,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: too near the tower pole",
+   "start_s": 0.0,
+   "end_s": 5.25,
+   "clock_end": "05:45:13"
+  }
+ ]
+}

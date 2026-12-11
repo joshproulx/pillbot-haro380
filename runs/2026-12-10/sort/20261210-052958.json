@@ -1,0 +1,108 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b8",
+  "board_x": 223.6,
+  "board_y": -22.2,
+  "clock_start": "05:29:58",
+  "close_cnn_conf": "",
+  "closed": true,
+  "cnn_conf": "",
+  "compartment": "round",
+  "delivered": true,
+  "grip_mm": 9.8,
+  "hand_turn_deg": 0.0,
+  "held": true,
+  "kind": "round",
+  "land_mm": 5.0,
+  "lies_deg": 73.5,
+  "long_px": 105.5,
+  "moved_since_survey_mm": 2.6,
+  "named_close": "round",
+  "named_close_cnn": "",
+  "named_close_rules": "round",
+  "named_cnn": "",
+  "named_survey": "round",
+  "namer": "rules",
+  "note": "",
+  "pick_x": 228.6,
+  "pick_y": -16.5,
+  "pill_id": "20261210-052958",
+  "redness": 7.0,
+  "seconds": 22.4,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; thinned board; shakedown",
+  "short_px": 81.1,
+  "slot": 4
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 4.8,
+   "clock_end": "05:30:03",
+   "pill_xy": [
+    223.6,
+    -22.2
+   ],
+   "kind": "round",
+   "turn_to": 0.0
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 4.8,
+   "end_s": 6.86,
+   "clock_end": "05:30:05"
+  },
+  {
+   "step": "lower",
+   "start_s": 6.86,
+   "end_s": 8.27,
+   "clock_end": "05:30:06"
+  },
+  {
+   "step": "close",
+   "start_s": 8.27,
+   "end_s": 9.55,
+   "clock_end": "05:30:08"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 9.55,
+   "end_s": 11.69,
+   "clock_end": "05:30:10",
+   "grip_mm": 9.8,
+   "held": true
+  },
+  {
+   "step": "rise",
+   "start_s": 11.69,
+   "end_s": 13.29,
+   "clock_end": "05:30:11"
+  },
+  {
+   "step": "carry",
+   "start_s": 13.29,
+   "end_s": 17.95,
+   "clock_end": "05:30:16"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 17.95,
+   "end_s": 19.81,
+   "clock_end": "05:30:18",
+   "grip_mm": 7.4
+  },
+  {
+   "step": "release",
+   "start_s": 19.81,
+   "end_s": 20.65,
+   "clock_end": "05:30:19"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 20.65,
+   "end_s": 22.43,
+   "clock_end": "05:30:20"
+  }
+ ]
+}

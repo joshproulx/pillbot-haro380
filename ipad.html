@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bench camera</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;padding:16px;font:17px/1.4 system-ui,sans-serif;background:#111;color:#eee;text-align:center}
+video{width:100%;max-height:70vh;background:#000;border-radius:10px}
+button{font:inherit;font-size:20px;padding:16px 28px;border-radius:12px;border:1px solid #3f8a4d;background:#234a2b;color:#fff;margin:14px 6px}
+#s{color:#bbb;min-height:1.5em}
+#s.bad{color:#ff8a80}
+</style></head><body>
+<h1 style="font-size:20px;margin:0 0 10px">Bench camera</h1>
+<video id="v" playsinline muted autoplay></video>
+<div><button id="go" onclick="start('environment')">Start back camera</button><button onclick="start('user')">Use front camera</button></div>
+<div id="s">Press Start, allow the camera, then leave this page open and the iPad plugged in.</div>
+<script>
+const v=document.getElementById('v'),s=document.getElementById('s'),c=document.createElement('canvas');
+let stream=null,timer=null,sent=0,fail=0,busy=false;
+function say(t,bad){s.textContent=t;s.className=bad?'bad':''}
+async function start(face){
+  try{
+    if(stream)stream.getTracks().forEach(t=>t.stop());
+    stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:face},width:{ideal:1920},height:{ideal:1080}}});
+    v.srcObject=stream;await v.play();
+    try{if(navigator.wakeLock)await navigator.wakeLock.request('screen')}catch(e){}
+    clearInterval(timer);timer=setInterval(send,200);
+  }catch(e){say('Camera did not start: '+e.message,true)}
+}
+function send(){
+  if(busy||!v.videoWidth)return;
+  const k=Math.min(1,1280/v.videoWidth);c.width=Math.round(v.videoWidth*k);c.height=Math.round(v.videoHeight*k);
+  c.getContext('2d').drawImage(v,0,0,c.width,c.height);busy=true;
+  c.toBlob(async b=>{
+    try{const r=await fetch('/upload/ipad',{method:'POST',headers:{'Content-Type':'image/jpeg'},body:b});
+      if(!r.ok)throw new Error(r.status);sent++;fail=0;say('Sending to the bench. Frames sent: '+sent+' ('+c.width+'x'+c.height+')')}
+    catch(e){fail++;if(fail>5)say('Not reaching the bench ('+e.message+'). Still trying.',true)}
+    busy=false},'image/jpeg',0.8);
+}
+document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&stream){try{if(navigator.wakeLock)await navigator.wakeLock.request('screen')}catch(e){}}});
+</script></body></html>

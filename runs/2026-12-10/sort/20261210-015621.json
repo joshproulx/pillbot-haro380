@@ -1,0 +1,91 @@
+{
+ "pill": {
+  "batch": "b2-test",
+  "board_x": 221.7,
+  "board_y": 60.3,
+  "clock_start": "01:56:21",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": 0.0,
+  "hand_turn_deg": 63.8,
+  "held": false,
+  "kind": "softgel",
+  "lies_deg": -87.7,
+  "long_px": 91.9,
+  "named_close": "softgel",
+  "named_survey": "round",
+  "pick_x": 224.5,
+  "pick_y": 64.0,
+  "pill_id": "20261210-015621",
+  "redness": 2.0,
+  "seconds": 21.6,
+  "setup": "tower on; lamp and room light on; 32 pills, crowded; shakedown of new detector",
+  "short_px": 61.0,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "go to pill",
+   "start_s": 0.0,
+   "end_s": 3.52,
+   "clock_end": "01:56:24"
+  },
+  {
+   "step": "aim at Z125",
+   "start_s": 3.52,
+   "end_s": 6.2,
+   "clock_end": "01:56:27",
+   "correction_mm": [
+    1.6,
+    3.2
+   ],
+   "turn_to": 63.8
+  },
+  {
+   "step": "turn and re-aim",
+   "start_s": 6.2,
+   "end_s": 9.35,
+   "clock_end": "01:56:30",
+   "correction_mm": [
+    -4.5,
+    -2.6
+   ]
+  },
+  {
+   "step": "aim at Z110",
+   "start_s": 9.35,
+   "end_s": 12.2,
+   "clock_end": "01:56:33",
+   "correction_mm": [
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 12.2,
+   "end_s": 13.48,
+   "clock_end": "01:56:34"
+  },
+  {
+   "step": "close",
+   "start_s": 13.48,
+   "end_s": 14.77,
+   "clock_end": "01:56:36"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 14.77,
+   "end_s": 16.96,
+   "clock_end": "01:56:38",
+   "grip_mm": 0.0,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 16.96,
+   "end_s": 21.64,
+   "clock_end": "01:56:42"
+  }
+ ]
+}

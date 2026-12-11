@@ -1,0 +1,45 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b13",
+  "board_x": "",
+  "board_y": "",
+  "clock_start": "06:06:30",
+  "close_cnn_conf": "",
+  "closed": false,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "tan",
+  "land_mm": "",
+  "lies_deg": "",
+  "long_px": "",
+  "moved_since_survey_mm": "",
+  "named_close": "",
+  "named_close_cnn": "",
+  "named_close_rules": "",
+  "named_cnn": "",
+  "named_survey": "tan",
+  "namer": "rules",
+  "note": "not where the survey saw it",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-060630",
+  "redness": "",
+  "seconds": 6.8,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; pills left from b12; measured pole, camera and reach limits; aim check on tan as well as red",
+  "short_px": "",
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: not where the survey saw it",
+   "start_s": 0.0,
+   "end_s": 6.84,
+   "clock_end": "06:06:37"
+  }
+ ]
+}

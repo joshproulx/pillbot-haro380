@@ -1,0 +1,92 @@
+{
+ "pill": {
+  "aim_bias_mm": "[4.5, 0.9]",
+  "aim_fix_mm": "",
+  "batch": "r4-cnn-softgel-board",
+  "board_x": 262.2,
+  "board_y": -23.6,
+  "clock_start": "23:35:54",
+  "close_cnn_conf": 0.998,
+  "closed": true,
+  "cnn_conf": 0.997,
+  "compartment": "",
+  "deep_mm": 0.0,
+  "delivered": false,
+  "grip_mm": -0.7,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": -15.0,
+  "held": false,
+  "kind": "round",
+  "land_mm": 4.5,
+  "lies_board_deg": "",
+  "lies_deg": 75.5,
+  "long_px": 107.6,
+  "moved_since_survey_mm": 0.6,
+  "named_close": "round",
+  "named_close_cnn": "round",
+  "named_close_rules": "round",
+  "named_cnn": "round",
+  "named_survey": "round",
+  "namer": "cnn",
+  "note": "closed on nothing",
+  "pick_x": 267.3,
+  "pick_y": -17.8,
+  "pick_z_used": 94.5,
+  "pill_id": "20261210-233554",
+  "pill_no": 6,
+  "redness": 7.0,
+  "seconds": 17.2,
+  "setup": "tower on; namer cnn; nudge on; round 4: fresh board of 16 (4 of each), tray emptied; as round 2 (learned namer, 5 closes per pill, nudge on, top camera shadow) except softgels: direction and middle measured on the board from the capsule's own colour; pick height in turn usual / 1.5 mm higher / 0.5 mm lower",
+  "short_px": 90.5,
+  "slot": "",
+  "softgel_grip": "",
+  "try_no": 1
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 4.23,
+   "clock_end": "23:35:58",
+   "pill_xy": [
+    262.2,
+    -23.6
+   ],
+   "kind": "round",
+   "turn_to": -15.0
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 4.23,
+   "end_s": 6.51,
+   "clock_end": "23:36:00"
+  },
+  {
+   "step": "lower",
+   "start_s": 6.51,
+   "end_s": 8.09,
+   "clock_end": "23:36:02"
+  },
+  {
+   "step": "close",
+   "start_s": 8.09,
+   "end_s": 9.39,
+   "clock_end": "23:36:03"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 9.39,
+   "end_s": 13.08,
+   "clock_end": "23:36:07",
+   "grip_mm": -0.7,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 13.08,
+   "end_s": 17.24,
+   "clock_end": "23:36:11"
+  }
+ ]
+}

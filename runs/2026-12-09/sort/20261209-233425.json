@@ -1,0 +1,116 @@
+{
+ "pill": {
+  "batch": "test",
+  "board_x": 172.7,
+  "board_y": 14.9,
+  "clock_start": "23:34:25",
+  "compartment": "red",
+  "delivered": true,
+  "grip_mm": 5.0,
+  "hand_turn_deg": 1.5,
+  "held": true,
+  "kind": "red",
+  "lies_deg": 1.1,
+  "long_px": 168.0,
+  "pick_x": 174.7,
+  "pick_y": 21.5,
+  "pill_id": "20261209-233425",
+  "redness": 5.0,
+  "seconds": 25.3,
+  "short_px": 82.0
+ },
+ "steps": [
+  {
+   "step": "look",
+   "start_s": 0.0,
+   "end_s": 3.18,
+   "clock_end": "23:34:28",
+   "pill_xy": [
+    172.7,
+    14.9
+   ]
+  },
+  {
+   "step": "aim at Z125",
+   "start_s": 3.18,
+   "end_s": 6.23,
+   "clock_end": "23:34:31",
+   "correction_mm": [
+    3.1,
+    0.4
+   ],
+   "turn_to": 1.5
+  },
+  {
+   "step": "turn and re-aim",
+   "start_s": 6.23,
+   "end_s": 8.03,
+   "clock_end": "23:34:33",
+   "correction_mm": [
+    -1.1,
+    0.1
+   ]
+  },
+  {
+   "step": "aim at Z110",
+   "start_s": 8.03,
+   "end_s": 10.9,
+   "clock_end": "23:34:36",
+   "correction_mm": [
+    0.0,
+    -0.1
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 10.9,
+   "end_s": 12.17,
+   "clock_end": "23:34:37"
+  },
+  {
+   "step": "close",
+   "start_s": 12.17,
+   "end_s": 13.47,
+   "clock_end": "23:34:38"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 13.47,
+   "end_s": 15.65,
+   "clock_end": "23:34:41",
+   "grip_mm": 5.0,
+   "held": true
+  },
+  {
+   "step": "rise",
+   "start_s": 15.65,
+   "end_s": 17.24,
+   "clock_end": "23:34:42"
+  },
+  {
+   "step": "carry",
+   "start_s": 17.24,
+   "end_s": 20.85,
+   "clock_end": "23:34:46"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 20.85,
+   "end_s": 22.66,
+   "clock_end": "23:34:48",
+   "grip_mm": 5.5
+  },
+  {
+   "step": "release",
+   "start_s": 22.66,
+   "end_s": 23.5,
+   "clock_end": "23:34:49"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 23.5,
+   "end_s": 25.29,
+   "clock_end": "23:34:50"
+  }
+ ]
+}

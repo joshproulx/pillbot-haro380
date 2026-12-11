@@ -1,0 +1,4 @@
+dataset/
+train_runs/
+bench_pictures.zip
+__pycache__/

@@ -1,0 +1,13 @@
+round,batches,counted,true_kind,comp1,comp2,comp3,comp4,comp5,left_on_board,knocked_off_board,slots,source,note
+1,n1-rules+n1b-leftovers+n1c-leftovers+n1d-retries+n1e-cnn-retries,2026-12-10,softgel,0,2,0,0,0,0,2,1:- 2:softgel 3:red 4:tan 5:round,runs/2026-12-10/bench_photo_before_r2.jpg,two softgels found off the board on the tower side partly under the tower
+1,n1-rules+n1b-leftovers+n1c-leftovers+n1d-retries+n1e-cnn-retries,2026-12-10,red,0,0,4,0,0,0,0,1:- 2:softgel 3:red 4:tan 5:round,runs/2026-12-10/bench_photo_before_r2.jpg,
+1,n1-rules+n1b-leftovers+n1c-leftovers+n1d-retries+n1e-cnn-retries,2026-12-10,tan,0,0,0,4,0,0,0,1:- 2:softgel 3:red 4:tan 5:round,runs/2026-12-10/bench_photo_before_r2.jpg,
+1,n1-rules+n1b-leftovers+n1c-leftovers+n1d-retries+n1e-cnn-retries,2026-12-10,round,0,0,0,0,3,1,0,1:- 2:softgel 3:red 4:tan 5:round,runs/2026-12-10/bench_photo_before_r2.jpg,the one left on the board was nearer the base than the arm can reach
+2,r2-cnn,2026-12-10,softgel,0,0,0,0,1,1,2,1:- 2:round 3:red 4:tan 5:softgel,runs/2026-12-10/bench_photo_after_r2_softgels.jpg,one still on the board pushed inside the near limit by its own misses; one off the plate under the tower; one in the gap between the plate and the tray
+2,r2-cnn,2026-12-10,red,0,0,4,0,0,0,0,1:- 2:round 3:red 4:tan 5:softgel,runs/2026-12-10/bench_photo_after_r2_softgels.jpg,
+2,r2-cnn,2026-12-10,tan,0,0,0,4,0,0,0,1:- 2:round 3:red 4:tan 5:softgel,runs/2026-12-10/bench_photo_after_r2_softgels.jpg,
+2,r2-cnn,2026-12-10,round,0,4,0,0,0,0,0,1:- 2:round 3:red 4:tan 5:softgel,runs/2026-12-10/bench_photo_after_r2_softgels.jpg,
+3,r3-cnn-softgel-grips,2026-12-10,softgel,0,0,0,0,0,1,3,1:- 2:round 3:red 4:tan 5:-,runs/2026-12-10/bench_photo_after_r3.jpg,one left on the board lying on a printed dashed line; three off the plate: far edge rail; gap by the tray's far corner; aluminium bed on the base side
+3,r3-cnn-softgel-grips,2026-12-10,red,0,0,4,0,0,0,0,1:- 2:round 3:red 4:tan 5:-,runs/2026-12-10/bench_photo_after_r3.jpg,
+3,r3-cnn-softgel-grips,2026-12-10,tan,0,0,0,4,0,0,0,1:- 2:round 3:red 4:tan 5:-,runs/2026-12-10/bench_photo_after_r3.jpg,
+3,r3-cnn-softgel-grips,2026-12-10,round,0,4,0,0,0,0,0,1:- 2:round 3:red 4:tan 5:-,runs/2026-12-10/bench_photo_after_r3.jpg,

@@ -1,0 +1,84 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b8",
+  "board_x": 260.7,
+  "board_y": 17.8,
+  "clock_start": "05:31:17",
+  "close_cnn_conf": "",
+  "closed": true,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": 7.1,
+  "hand_turn_deg": 7.3,
+  "held": true,
+  "kind": "tan",
+  "land_mm": 5.0,
+  "lies_deg": 7.3,
+  "long_px": 157.0,
+  "moved_since_survey_mm": 3.5,
+  "named_close": "tan",
+  "named_close_cnn": "",
+  "named_close_rules": "tan",
+  "named_cnn": "",
+  "named_survey": "tan",
+  "namer": "rules",
+  "note": "",
+  "pick_x": 266.5,
+  "pick_y": 24.3,
+  "pill_id": "20261210-053117",
+  "redness": 8.0,
+  "seconds": 18.9,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; thinned board; shakedown",
+  "short_px": 76.8,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 5.06,
+   "clock_end": "05:31:22",
+   "pill_xy": [
+    260.7,
+    17.8
+   ],
+   "kind": "tan",
+   "turn_to": 7.3
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 5.06,
+   "end_s": 7.11,
+   "clock_end": "05:31:24"
+  },
+  {
+   "step": "lower",
+   "start_s": 7.11,
+   "end_s": 8.69,
+   "clock_end": "05:31:26"
+  },
+  {
+   "step": "close",
+   "start_s": 8.69,
+   "end_s": 9.98,
+   "clock_end": "05:31:27"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 9.98,
+   "end_s": 12.08,
+   "clock_end": "05:31:29",
+   "grip_mm": 7.1,
+   "held": true
+  },
+  {
+   "step": "lost while rising: opened low",
+   "start_s": 12.08,
+   "end_s": 18.87,
+   "clock_end": "05:31:36",
+   "grip_mm": null
+  }
+ ]
+}

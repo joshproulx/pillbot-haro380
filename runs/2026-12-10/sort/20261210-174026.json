@@ -1,0 +1,46 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "n1-rules",
+  "board_x": 252.7,
+  "board_y": -29.2,
+  "clock_start": "17:40:26",
+  "close_cnn_conf": "",
+  "closed": false,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "grip_unreadable": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "tan",
+  "land_mm": "",
+  "lies_deg": -11.8,
+  "long_px": 162.4,
+  "moved_since_survey_mm": 1.2,
+  "named_close": "unknown",
+  "named_close_cnn": "",
+  "named_close_rules": "unknown",
+  "named_cnn": "",
+  "named_survey": "tan",
+  "namer": "rules",
+  "note": "not recognised in the second look",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-174026",
+  "redness": 8.0,
+  "seconds": 7.7,
+  "setup": "tower on; namer rules; namer comparison 1 of 4; fresh board 16 pills (4 each); lamp and room light on; camera re-aimed and fitted; standing aim correction; softgels across width",
+  "short_px": 143.5,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: not recognised in the second look",
+   "start_s": 0.0,
+   "end_s": 7.67,
+   "clock_end": "17:40:34"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "r4-cnn-softgel-board",
+  "board_x": 224.7,
+  "board_y": -66.0,
+  "clock_start": "23:38:43",
+  "close_cnn_conf": 1.0,
+  "closed": false,
+  "cnn_conf": 1.0,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "grip_unreadable": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "softgel",
+  "land_mm": "",
+  "lies_board_deg": -19.8,
+  "lies_deg": -30.5,
+  "long_mm": 12.74,
+  "long_px": 86.0,
+  "moved_since_survey_mm": 1.2,
+  "named_close": "softgel",
+  "named_close_cnn": "softgel",
+  "named_close_rules": "softgel",
+  "named_cnn": "softgel",
+  "named_survey": "softgel",
+  "namer": "cnn",
+  "note": "no room for the fingers",
+  "pick_x": "",
+  "pick_y": "",
+  "pick_z_used": "",
+  "pill_id": "20261210-233843",
+  "pill_no": 7,
+  "redness": 1.0,
+  "seconds": 8.2,
+  "setup": "tower on; namer cnn; nudge on; round 4: fresh board of 16 (4 of each), tray emptied; as round 2 (learned namer, 5 closes per pill, nudge on, top camera shadow) except softgels: direction and middle measured on the board from the capsule's own colour; pick height in turn usual / 1.5 mm higher / 0.5 mm lower",
+  "short_mm": 8.14,
+  "short_px": 74.0,
+  "slot": "",
+  "softgel_grip": "board",
+  "try_no": 1
+ },
+ "steps": [
+  {
+   "step": "look: no room for the fingers",
+   "start_s": 0.0,
+   "end_s": 8.17,
+   "clock_end": "23:38:51"
+  }
+ ]
+}

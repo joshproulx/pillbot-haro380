@@ -1,0 +1,40 @@
+{
+ "measured": "2026-12-09, after the re-home, with the wrist camera looking across the tray (hand turned -90 at Y98, Z200)",
+ "dividers_x": [
+  70,
+  115,
+  160,
+  205,
+  250,
+  295
+ ],
+ "release_y": 168.0,
+ "release_z": 122.0,
+ "slots": [
+  {
+   "x": 92.5,
+   "kind": null
+  },
+  {
+   "x": 137.5,
+   "kind": "tan",
+   "assigned": "2026-12-10 23:34:21"
+  },
+  {
+   "x": 182.5,
+   "kind": "red",
+   "assigned": "2026-12-10 23:33:28"
+  },
+  {
+   "x": 227.5,
+   "kind": "round",
+   "assigned": "2026-12-10 23:33:54"
+  },
+  {
+   "x": 272.5,
+   "kind": "softgel",
+   "assigned": "2026-12-10 23:39:47"
+  }
+ ],
+ "note": "Jaw centre positions. The hand goes 6.2 mm further toward plus Y. Slots are numbered 1 to 5 from the arm's base outward. 'kind' is filled in by wsort.py when the first pill of a kind is delivered. Emptied by hand on 10 December."
+}

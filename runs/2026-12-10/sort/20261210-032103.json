@@ -1,0 +1,39 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b6",
+  "board_x": "",
+  "board_y": "",
+  "clock_start": "03:21:03",
+  "closed": false,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "round",
+  "land_mm": "",
+  "lies_deg": "",
+  "long_px": "",
+  "moved_since_survey_mm": "",
+  "named_close": "",
+  "named_survey": "round",
+  "note": "not where the survey saw it",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-032103",
+  "redness": "",
+  "seconds": 3.8,
+  "setup": "tower on; lamp and room light on; 9 pills left; no re-home; self-calibration; aim correction that varies with reach, from red checks; pick height 92.5",
+  "short_px": "",
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: not where the survey saw it",
+   "start_s": 0.0,
+   "end_s": 3.84,
+   "clock_end": "03:21:06"
+  }
+ ]
+}

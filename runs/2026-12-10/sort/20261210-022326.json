@@ -1,0 +1,38 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b2",
+  "board_x": 259.3,
+  "board_y": 34.1,
+  "clock_start": "02:23:26",
+  "closed": false,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "softgel",
+  "lies_deg": -15.4,
+  "long_px": 76.0,
+  "moved_since_survey_mm": 2.3,
+  "named_close": "softgel",
+  "named_survey": "softgel",
+  "note": "no room for the fingers",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-022326",
+  "redness": 2.0,
+  "seconds": 5.2,
+  "setup": "tower on; lamp and room light on; 30 pills, crowded; after bump, no re-home; self-calibration; second look at Z200; pick height 93.5",
+  "short_px": 61.0,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: no room for the fingers",
+   "start_s": 0.0,
+   "end_s": 5.23,
+   "clock_end": "02:23:31"
+  }
+ ]
+}

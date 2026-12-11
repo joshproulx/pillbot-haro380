@@ -1,0 +1,116 @@
+{
+ "pill": {
+  "batch": "b2-test",
+  "board_x": 266.2,
+  "board_y": 18.4,
+  "clock_start": "01:57:04",
+  "compartment": "tan",
+  "delivered": true,
+  "grip_mm": 5.9,
+  "hand_turn_deg": 87.2,
+  "held": true,
+  "kind": "tan",
+  "lies_deg": 81.4,
+  "long_px": 220.0,
+  "named_close": "unknown",
+  "named_survey": "tan",
+  "pick_x": 270.2,
+  "pick_y": 14.9,
+  "pill_id": "20261210-015704",
+  "redness": 3.0,
+  "seconds": 29.1,
+  "setup": "tower on; lamp and room light on; 32 pills, crowded; shakedown of new detector",
+  "short_px": 56.7,
+  "slot": 3
+ },
+ "steps": [
+  {
+   "step": "go to pill",
+   "start_s": 0.0,
+   "end_s": 2.83,
+   "clock_end": "01:57:07"
+  },
+  {
+   "step": "aim at Z125",
+   "start_s": 2.83,
+   "end_s": 5.67,
+   "clock_end": "01:57:10",
+   "correction_mm": [
+    13.5,
+    -8.3
+   ],
+   "turn_to": 87.2
+  },
+  {
+   "step": "turn and re-aim",
+   "start_s": 5.67,
+   "end_s": 9.41,
+   "clock_end": "01:57:14",
+   "correction_mm": [
+    -1.9,
+    5.8
+   ]
+  },
+  {
+   "step": "aim at Z110",
+   "start_s": 9.41,
+   "end_s": 12.52,
+   "clock_end": "01:57:17",
+   "correction_mm": [
+    0.0,
+    3.6
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 12.52,
+   "end_s": 13.58,
+   "clock_end": "01:57:18"
+  },
+  {
+   "step": "close",
+   "start_s": 13.58,
+   "end_s": 14.87,
+   "clock_end": "01:57:19"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 14.87,
+   "end_s": 17.05,
+   "clock_end": "01:57:21",
+   "grip_mm": 5.9,
+   "held": true
+  },
+  {
+   "step": "rise",
+   "start_s": 17.05,
+   "end_s": 19.91,
+   "clock_end": "01:57:24"
+  },
+  {
+   "step": "carry",
+   "start_s": 19.91,
+   "end_s": 24.56,
+   "clock_end": "01:57:29"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 24.56,
+   "end_s": 26.44,
+   "clock_end": "01:57:31",
+   "grip_mm": 5.6
+  },
+  {
+   "step": "release",
+   "start_s": 26.44,
+   "end_s": 27.29,
+   "clock_end": "01:57:31"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 27.29,
+   "end_s": 29.05,
+   "clock_end": "01:57:33"
+  }
+ ]
+}

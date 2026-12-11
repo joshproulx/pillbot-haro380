@@ -1,0 +1,37 @@
+{
+ "pill": {
+  "batch": "b2-test2",
+  "board_x": 250.8,
+  "board_y": 62.4,
+  "clock_start": "02:05:17",
+  "closed": false,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "round",
+  "lies_deg": -44.9,
+  "long_px": 166.5,
+  "moved_since_survey_mm": 8.6,
+  "named_close": "unknown",
+  "named_survey": "round",
+  "note": "not recognised in the second look",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-020517",
+  "redness": 7.0,
+  "seconds": 3.9,
+  "setup": "tower on; lamp and room light on; 31 pills, crowded; second look at Z200 instead of close-up aim; camera self-check",
+  "short_px": 101.7,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: not recognised in the second look",
+   "start_s": 0.0,
+   "end_s": 3.93,
+   "clock_end": "02:05:20"
+  }
+ ]
+}

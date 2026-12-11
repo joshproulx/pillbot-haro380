@@ -1,0 +1,14 @@
+{
+  "measured": "2026-12-09, after the re-home, with the wrist camera looking across the tray (hand turned -90 at Y98, Z200)",
+  "dividers_x": [70, 115, 160, 205, 250, 295],
+  "release_y": 168.0,
+  "release_z": 122.0,
+  "compartments": {
+    "spare":   {"x": 92.5,  "holds": "empty on 9 December"},
+    "tan":     {"x": 137.5, "holds": "long tan tablets"},
+    "red":     {"x": 182.5, "holds": "red tablets"},
+    "round":   {"x": 227.5, "holds": "round pale tablets"},
+    "softgel": {"x": 272.5, "holds": "softgels"}
+  },
+  "note": "Jaw centre positions. The hand goes 6.2 mm further toward plus Y, because the jaws sit that far to the minus-Y side of the hand's axis. Contents were read by eye from the pictures, not by program."
+}

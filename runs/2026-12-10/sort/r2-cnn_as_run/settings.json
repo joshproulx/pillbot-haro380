@@ -1,0 +1,90 @@
+{
+ "setup": "tower on; namer cnn; nudge on; round 2: fresh board of 16 (4 of each), tray emptied; learned namer; retries up to 5 closes per pill; nudge on; top camera shadow look",
+ "namer": "cnn",
+ "nudge": true,
+ "nudge_mm": 16.0,
+ "max_tries": 5,
+ "reach": [
+  172.5,
+  322.0
+ ],
+ "board": [
+  90.0,
+  305.0,
+  -138.0,
+  82.0
+ ],
+ "pick_z": 94.5,
+ "jaw_d": [
+  -4.3,
+  -3.4
+ ],
+ "jaw_y": 6.2,
+ "deep_mm": {
+  "softgel": 0.0
+ },
+ "body_mm": {
+  "round": 10.5,
+  "tan": 8.5,
+  "red": 7.0,
+  "softgel": 7.5
+ },
+ "finger": [
+  5.0,
+  16.0,
+  5.0
+ ],
+ "held_mm": 1.2,
+ "tower": {
+  "on": true,
+  "min_hand_y": -95.0
+ },
+ "aim_bias_at_start": [
+  0.985,
+  3.68
+ ],
+ "survey_stops": [
+  [
+   180.0,
+   -62.0
+  ],
+  [
+   180.0,
+   22.0
+  ],
+  [
+   222.0,
+   -62.0
+  ],
+  [
+   222.0,
+   22.0
+  ],
+  [
+   264.0,
+   -62.0
+  ],
+  [
+   264.0,
+   22.0
+  ],
+  [
+   306.0,
+   -62.0
+  ],
+  [
+   306.0,
+   22.0
+  ],
+  [
+   328.0,
+   -40.0
+  ],
+  [
+   328.0,
+   22.0
+  ]
+ ],
+ "tower_look": "shadow",
+ "cnn_min_conf": 0.8
+}

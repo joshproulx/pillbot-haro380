@@ -1,0 +1,19 @@
+{
+ "land_fwd": 0.0,
+ "arm_dx": 0.7,
+ "arm_dy": 2.0,
+ "dz": 0.0,
+ "aim_du": 1.0,
+ "aim_dv": 27.0,
+ "aim_checked": true,
+ "aim_samples": [
+  [
+   232.0,
+   5.2
+  ],
+  [
+   188.3,
+   3.53
+  ]
+ ]
+}

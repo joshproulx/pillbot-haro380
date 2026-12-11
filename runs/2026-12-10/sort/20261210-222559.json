@@ -1,0 +1,49 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "r3-cnn-softgel-grips",
+  "board_x": "",
+  "board_y": "",
+  "clock_start": "22:25:59",
+  "close_cnn_conf": "",
+  "closed": false,
+  "cnn_conf": 1.0,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "grip_unreadable": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "softgel",
+  "land_mm": "",
+  "lies_deg": "",
+  "long_px": "",
+  "moved_since_survey_mm": "",
+  "named_close": "",
+  "named_close_cnn": "",
+  "named_close_rules": "",
+  "named_cnn": "softgel",
+  "named_survey": "softgel",
+  "namer": "cnn",
+  "note": "not where the survey saw it",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-222559",
+  "pill_no": 13,
+  "redness": "",
+  "seconds": 7.5,
+  "setup": "tower on; namer cnn; nudge on; round 3: fresh board of 16 (4 of each), tray emptied; as round 2 (learned namer, 5 closes per pill, nudge on, top camera shadow) except softgel grips taken in turn: across, quick lift, lengthwise, 3 mm deeper",
+  "short_px": "",
+  "slot": "",
+  "softgel_grip": "",
+  "try_no": 3
+ },
+ "steps": [
+  {
+   "step": "look: not where the survey saw it",
+   "start_s": 0.0,
+   "end_s": 7.47,
+   "clock_end": "22:26:06"
+  }
+ ]
+}

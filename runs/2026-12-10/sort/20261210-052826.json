@@ -1,0 +1,83 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b8",
+  "board_x": 203.0,
+  "board_y": 3.3,
+  "clock_start": "05:28:26",
+  "close_cnn_conf": "",
+  "closed": true,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": -0.6,
+  "hand_turn_deg": 59.5,
+  "held": false,
+  "kind": "softgel",
+  "land_mm": 5.0,
+  "lies_deg": 59.5,
+  "long_px": 74.7,
+  "moved_since_survey_mm": 3.1,
+  "named_close": "softgel",
+  "named_close_cnn": "",
+  "named_close_rules": "softgel",
+  "named_cnn": "",
+  "named_survey": "softgel",
+  "namer": "rules",
+  "note": "closed on nothing",
+  "pick_x": 213.3,
+  "pick_y": 6.5,
+  "pill_id": "20261210-052826",
+  "redness": 1.0,
+  "seconds": 14.9,
+  "setup": "tower on; namer rules; re-homed; lamp and room light on; thinned board; shakedown",
+  "short_px": 48.0,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 3.13,
+   "clock_end": "05:28:29",
+   "pill_xy": [
+    203.0,
+    3.3
+   ],
+   "kind": "softgel",
+   "turn_to": 59.5
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 3.13,
+   "end_s": 5.49,
+   "clock_end": "05:28:31"
+  },
+  {
+   "step": "lower",
+   "start_s": 5.49,
+   "end_s": 7.07,
+   "clock_end": "05:28:33"
+  },
+  {
+   "step": "close",
+   "start_s": 7.07,
+   "end_s": 8.36,
+   "clock_end": "05:28:34"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 8.36,
+   "end_s": 10.49,
+   "clock_end": "05:28:36",
+   "grip_mm": -0.6,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 10.49,
+   "end_s": 14.93,
+   "clock_end": "05:28:41"
+  }
+ ]
+}

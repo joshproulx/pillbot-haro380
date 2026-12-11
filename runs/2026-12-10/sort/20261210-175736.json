@@ -1,0 +1,87 @@
+{
+ "pill": {
+  "aim_bias_mm": "[1.0, 3.7]",
+  "aim_fix_mm": "",
+  "batch": "n1c-leftovers",
+  "board_x": 180.6,
+  "board_y": -28.7,
+  "clock_start": "17:57:36",
+  "close_cnn_conf": "",
+  "closed": true,
+  "cnn_conf": "",
+  "compartment": "",
+  "deep_mm": 0.0,
+  "delivered": false,
+  "grip_mm": -0.6,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": -35.6,
+  "held": false,
+  "kind": "softgel",
+  "land_mm": 3.8,
+  "lies_deg": -35.6,
+  "long_px": 94.6,
+  "moved_since_survey_mm": 1.4,
+  "named_close": "softgel",
+  "named_close_cnn": "",
+  "named_close_rules": "softgel",
+  "named_cnn": "",
+  "named_survey": "softgel",
+  "namer": "rules",
+  "note": "closed on nothing",
+  "pick_x": 182.8,
+  "pick_y": -22.0,
+  "pill_id": "20261210-175736",
+  "redness": 3.0,
+  "seconds": 18.1,
+  "setup": "tower on; namer rules; nudge on; test of new rules on the pills left by n1: reach 172.5, off-centre grip on long tablets, shadow-free outlines, nudge; close-check correction capped at reach",
+  "short_px": 70.1,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 4.19,
+   "clock_end": "17:57:40",
+   "pill_xy": [
+    180.6,
+    -28.7
+   ],
+   "kind": "softgel",
+   "turn_to": -35.6
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 4.19,
+   "end_s": 6.26,
+   "clock_end": "17:57:42"
+  },
+  {
+   "step": "lower",
+   "start_s": 6.26,
+   "end_s": 7.6,
+   "clock_end": "17:57:44"
+  },
+  {
+   "step": "close",
+   "start_s": 7.6,
+   "end_s": 8.96,
+   "clock_end": "17:57:45"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 8.96,
+   "end_s": 13.54,
+   "clock_end": "17:57:50",
+   "grip_mm": -0.6,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 13.54,
+   "end_s": 18.08,
+   "clock_end": "17:57:54"
+  }
+ ]
+}

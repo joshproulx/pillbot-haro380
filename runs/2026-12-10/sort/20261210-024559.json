@@ -1,0 +1,111 @@
+{
+ "pill": {
+  "aim_fix_mm": "[1.7, 0.3]",
+  "batch": "b3",
+  "board_x": 233.6,
+  "board_y": -40.7,
+  "clock_start": "02:45:59",
+  "closed": true,
+  "compartment": "red",
+  "delivered": true,
+  "grip_mm": 5.1,
+  "hand_turn_deg": -3.8,
+  "held": true,
+  "kind": "red",
+  "lies_deg": -3.8,
+  "long_px": 135.3,
+  "moved_since_survey_mm": 2.0,
+  "named_close": "red",
+  "named_survey": "red",
+  "note": "",
+  "pick_x": 235.8,
+  "pick_y": -34.2,
+  "pill_id": "20261210-024559",
+  "redness": 77.0,
+  "seconds": 23.3,
+  "setup": "tower on; lamp and room light on; 14 pills, thinned; after bump, no re-home; self-calibration (cross covered by a tablet, last values used); second look at Z200; pick height 93.5",
+  "short_px": 63.6,
+  "slot": 3
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 3.62,
+   "clock_end": "02:46:03",
+   "pill_xy": [
+    233.6,
+    -40.7
+   ],
+   "kind": "red",
+   "turn_to": -3.8
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 3.62,
+   "end_s": 5.71,
+   "clock_end": "02:46:05"
+  },
+  {
+   "step": "aim check on red",
+   "start_s": 5.71,
+   "end_s": 7.27,
+   "clock_end": "02:46:07",
+   "correction_mm": [
+    1.7,
+    0.3
+   ]
+  },
+  {
+   "step": "lower",
+   "start_s": 7.27,
+   "end_s": 8.63,
+   "clock_end": "02:46:08"
+  },
+  {
+   "step": "close",
+   "start_s": 8.63,
+   "end_s": 9.94,
+   "clock_end": "02:46:09"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 9.94,
+   "end_s": 12.31,
+   "clock_end": "02:46:12",
+   "grip_mm": 5.1,
+   "held": true
+  },
+  {
+   "step": "rise",
+   "start_s": 12.31,
+   "end_s": 14.12,
+   "clock_end": "02:46:13"
+  },
+  {
+   "step": "carry",
+   "start_s": 14.12,
+   "end_s": 18.59,
+   "clock_end": "02:46:18"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 18.59,
+   "end_s": 20.67,
+   "clock_end": "02:46:20",
+   "grip_mm": 3.1
+  },
+  {
+   "step": "release",
+   "start_s": 20.67,
+   "end_s": 21.59,
+   "clock_end": "02:46:21"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 21.59,
+   "end_s": 23.3,
+   "clock_end": "02:46:23"
+  }
+ ]
+}

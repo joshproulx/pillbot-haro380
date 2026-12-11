@@ -1,0 +1,8 @@
+# For the Mac that runs the sorter (wsort.py and the measuring scripts). Versions are the ones in use on 10 December 2026.
+opencv-python>=4.11
+numpy>=1.26,<2
+scipy>=1.13          # camcal.py only (fitting the hand camera's view)
+ultralytics>=8.4     # learned pill namer (--namer cnn); installs torch
+# ml/ training and evaluation only:
+# scikit-learn
+# scikit-image

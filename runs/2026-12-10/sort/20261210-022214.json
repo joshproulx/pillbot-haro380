@@ -1,0 +1,101 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "b2",
+  "board_x": 202.6,
+  "board_y": -33.1,
+  "clock_start": "02:22:14",
+  "closed": true,
+  "compartment": "round",
+  "delivered": true,
+  "grip_mm": 8.2,
+  "hand_turn_deg": 70.7,
+  "held": true,
+  "kind": "round",
+  "lies_deg": 62.6,
+  "long_px": 106.0,
+  "moved_since_survey_mm": 0.6,
+  "named_close": "round",
+  "named_survey": "round",
+  "note": "",
+  "pick_x": 196.7,
+  "pick_y": -31.0,
+  "pill_id": "20261210-022214",
+  "redness": 7.0,
+  "seconds": 24.6,
+  "setup": "tower on; lamp and room light on; 30 pills, crowded; after bump, no re-home; self-calibration; second look at Z200; pick height 93.5",
+  "short_px": 91.4,
+  "slot": 4
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 4.17,
+   "clock_end": "02:22:18",
+   "pill_xy": [
+    202.6,
+    -33.1
+   ],
+   "kind": "round",
+   "turn_to": 70.7
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 4.17,
+   "end_s": 6.95,
+   "clock_end": "02:22:21"
+  },
+  {
+   "step": "lower",
+   "start_s": 6.95,
+   "end_s": 8.53,
+   "clock_end": "02:22:23"
+  },
+  {
+   "step": "close",
+   "start_s": 8.53,
+   "end_s": 9.82,
+   "clock_end": "02:22:24"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 9.82,
+   "end_s": 12.24,
+   "clock_end": "02:22:26",
+   "grip_mm": 8.2,
+   "held": true
+  },
+  {
+   "step": "rise",
+   "start_s": 12.24,
+   "end_s": 14.97,
+   "clock_end": "02:22:29"
+  },
+  {
+   "step": "carry",
+   "start_s": 14.97,
+   "end_s": 20.05,
+   "clock_end": "02:22:34"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 20.05,
+   "end_s": 21.92,
+   "clock_end": "02:22:36",
+   "grip_mm": 7.7
+  },
+  {
+   "step": "release",
+   "start_s": 21.92,
+   "end_s": 22.78,
+   "clock_end": "02:22:37"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 22.78,
+   "end_s": 24.55,
+   "clock_end": "02:22:39"
+  }
+ ]
+}

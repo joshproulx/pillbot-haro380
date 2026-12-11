@@ -1,0 +1,89 @@
+{
+ "pill": {
+  "aim_bias_mm": "[2.2, 2.3]",
+  "aim_fix_mm": "",
+  "batch": "r2-cnn",
+  "board_x": 211.0,
+  "board_y": -41.8,
+  "clock_start": "20:49:42",
+  "close_cnn_conf": 1.0,
+  "closed": true,
+  "cnn_conf": 1.0,
+  "compartment": "",
+  "deep_mm": 0.0,
+  "delivered": false,
+  "grip_mm": -0.6,
+  "grip_off_centre_mm": 0.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": 40.6,
+  "held": false,
+  "kind": "softgel",
+  "land_mm": 3.2,
+  "lies_deg": 40.6,
+  "long_px": 67.2,
+  "moved_since_survey_mm": 2.2,
+  "named_close": "softgel",
+  "named_close_cnn": "softgel",
+  "named_close_rules": "unknown",
+  "named_cnn": "softgel",
+  "named_survey": "softgel",
+  "namer": "cnn",
+  "note": "closed on nothing",
+  "pick_x": 210.0,
+  "pick_y": -31.3,
+  "pill_id": "20261210-204942",
+  "pill_no": 8,
+  "redness": 0.0,
+  "seconds": 21.2,
+  "setup": "tower on; namer cnn; nudge on; round 2: fresh board of 16 (4 of each), tray emptied; learned namer; retries up to 5 closes per pill; nudge on; top camera shadow look",
+  "short_px": 53.7,
+  "slot": "",
+  "try_no": 3
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 6.98,
+   "clock_end": "20:49:49",
+   "pill_xy": [
+    211.0,
+    -41.8
+   ],
+   "kind": "softgel",
+   "turn_to": 40.6
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 6.98,
+   "end_s": 9.32,
+   "clock_end": "20:49:51"
+  },
+  {
+   "step": "lower",
+   "start_s": 9.32,
+   "end_s": 10.9,
+   "clock_end": "20:49:53"
+  },
+  {
+   "step": "close",
+   "start_s": 10.9,
+   "end_s": 12.2,
+   "clock_end": "20:49:54"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 12.2,
+   "end_s": 16.88,
+   "clock_end": "20:49:58",
+   "grip_mm": -0.6,
+   "held": false
+  },
+  {
+   "step": "miss: opened low",
+   "start_s": 16.88,
+   "end_s": 21.18,
+   "clock_end": "20:50:03"
+  }
+ ]
+}

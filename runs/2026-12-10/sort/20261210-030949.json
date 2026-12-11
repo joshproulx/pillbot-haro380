@@ -1,0 +1,38 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "land",
+  "board_x": 205.0,
+  "board_y": 53.9,
+  "clock_start": "03:09:49",
+  "closed": false,
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "round",
+  "lies_deg": 79.7,
+  "long_px": 119.0,
+  "moved_since_survey_mm": 1.2,
+  "named_close": "round",
+  "named_survey": "round",
+  "note": "no room for the fingers",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-030949",
+  "redness": 7.0,
+  "seconds": 3.8,
+  "setup": "tower on",
+  "short_px": 85.5,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: no room for the fingers",
+   "start_s": 0.0,
+   "end_s": 3.79,
+   "clock_end": "03:09:53"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haro380 bench</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;padding:14px;font:15px/1.4 system-ui,sans-serif;background:#111;color:#eee}
+h1{font-size:18px;margin:0}
+.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:10px}
+#state{font-weight:600;padding:3px 10px;border-radius:99px;background:#1f3a24}
+#state.bad{background:#5a1c1c}
+#pos{color:#bbb;font-variant-numeric:tabular-nums}
+.feeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+figure{margin:0;background:#1c1c1c;border-radius:8px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+figcaption{padding:5px 10px;color:#ccc;font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.panel{background:#1a1a1a;border-radius:10px;padding:12px}
+.panel h2{font-size:13px;font-weight:600;color:#aaa;margin:0 0 8px;text-transform:none}
+button{font:inherit;padding:11px 12px;border-radius:8px;border:1px solid #4a4a4a;background:#2a2a2a;color:#eee;cursor:pointer;touch-action:manipulation}
+button:hover:not(:disabled){background:#353535}
+button:disabled{opacity:.35;cursor:default}
+button small{display:block;color:#aaa;font-size:11px}
+#lock{background:#234a2b;border-color:#3f8a4d;min-width:170px}
+#lock.on{background:#7a5c00;border-color:#c79a00}
+#pause{background:#8b1a1a;border-color:#d33;font-weight:600;min-width:170px}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.col{display:grid;gap:6px}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+.row button{flex:1}
+.seg button{padding:8px 0;min-width:44px}
+.seg button.sel{background:#1d4ed8;border-color:#60a5fa}
+#msg{min-height:1.5em;color:#ddd;margin:8px 0}
+#msg.bad{color:#ff8a80}
+.hint{color:#888;font-size:12px;margin-top:8px}
+</style></head><body>
+<div class="top"><h1>Haro380 bench</h1><span id="state">...</span><span id="pos"></span></div>
+<div class="feeds">
+<figure><img src="/stream/tower" alt="Tower camera"><figcaption>Tower camera, looking down at the board</figcaption></figure>
+<figure><img src="/stream/wrist" alt="Wrist camera"><figcaption>Wrist camera, on the hand</figcaption></figure>
+<figure id="ipadfig" style="display:none"><img id="ipadimg" alt="iPad camera"><figcaption>iPad camera</figcaption></figure>
+</div>
+<div class="bar">
+<button id="lock" onclick="lock()">Unlock movement</button>
+<button id="pause" onclick="post('/api/hold',{})">Pause and lock</button>
+<span class="hint" style="margin:0">Stay within reach of the red stop while movement is unlocked.</span>
+</div>
+<div id="msg"></div>
+<div class="panels">
+<div class="panel"><h2>Slide the hand (as you stand at the front)</h2>
+<div class="pad">
+<span></span><button class="m" onclick="jog(0,-1,0)">&#8593;<small>to the wall</small></button><span></span>
+<button class="m" onclick="jog(1,0,0)">&#8592;<small>reach out</small></button><span></span><button class="m" onclick="jog(-1,0,0)">&#8594;<small>pull in</small></button>
+<span></span><button class="m" onclick="jog(0,1,0)">&#8595;<small>to the tray</small></button><span></span>
+</div>
+<div class="hint">Arrow keys do the same.</div></div>
+<div class="panel"><h2>Height and step</h2>
+<div class="row"><button class="m" onclick="jog(0,0,1)">Raise<small>W</small></button><button class="m" onclick="jog(0,0,-1)">Lower<small>S</small></button></div>
+<h2 style="margin-top:12px">Step size, mm</h2>
+<div class="row seg" id="steps"></div></div>
+<div class="panel"><h2>Pincher</h2>
+<div class="row"><button class="m" onclick="post('/api/gripper',{to:'a'})">Open<small>O</small></button><button class="m" onclick="post('/api/gripper',{to:'b'})">Close<small>C</small></button><button class="m" onclick="post('/api/gripper',{to:'off'})">Relax</button></div>
+<h2 style="margin-top:12px">Turn the hand</h2>
+<div class="row"><button class="m" onclick="turn(15)">&#8634; 15&deg;</button><button class="m" onclick="turn(-15)">&#8635; 15&deg;</button></div></div>
+<div class="panel"><h2>Tilt the hand</h2>
+<div class="row"><button class="m" onclick="go({b:0})">Straight down</button><button class="m" onclick="go({b:-30})">30&deg;</button><button class="m" onclick="go({b:-55})">55&deg;</button></div>
+<h2 style="margin-top:12px">Go to</h2>
+<div class="row"><button class="m" onclick="post('/api/goto',{to:'park'})">Park<small>clears the tower view</small></button><button class="m" onclick="post('/api/goto',{to:'board'})">Over the board</button></div></div>
+</div>
+<script>
+let enabled=false,step=10,busy=null,idle=false,cart=null;
+const $=id=>document.getElementById(id);
+[2,5,10,20,50].forEach(v=>{const b=document.createElement('button');b.textContent=v;b.onclick=()=>{step=v;drawSteps()};b.dataset.v=v;$('steps').appendChild(b)});
+function drawSteps(){document.querySelectorAll('#steps button').forEach(b=>b.className=(+b.dataset.v===step)?'sel':'')}
+drawSteps();
+async function post(u,b){
+  try{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
+  const j=await r.json();say(j.message||'',!j.ok);tick();return j;}catch(e){say('Page lost contact with the Jetson',true)}
+}
+function say(t,bad){$('msg').textContent=t;$('msg').className=bad?'bad':''}
+function lock(){post('/api/enable',{on:!enabled})}
+function jog(x,y,z){post('/api/move',{dx:x*step,dy:y*step,dz:z*step})}
+function go(t){post('/api/moveto',t)}
+function turn(d){if(cart)go({c:Math.round(cart[5]+d)})}
+async function tick(){
+  const el=$('state');
+  try{
+    const s=await (await fetch('/status')).json();
+    enabled=s.enabled;busy=s.busy;cart=s.arm.cartesian||null;
+    const old=s.arm.stamp?(Date.now()/1000-s.arm.stamp>5):true;
+    idle=!s.arm.error&&!old&&s.arm.state==='Idle'&&!busy;
+    el.textContent=s.arm.error?('No answer from the arm'):(busy?('Busy: '+busy):s.arm.state+(old?' (stale)':''));
+    el.className=(s.arm.error||old)?'bad':'';
+    if(cart)$('pos').textContent='X '+cart[0].toFixed(1)+'   Y '+cart[1].toFixed(1)+'   Z '+cart[2].toFixed(1)+' mm   tilt '+(-cart[4]).toFixed(0)+'°   turn '+cart[5].toFixed(0)+'°';
+    const lb=$('lock');lb.textContent=enabled?'Lock movement':'Unlock movement';lb.className=enabled?'on':'';
+    document.querySelectorAll('.m').forEach(b=>b.disabled=!enabled||!idle);
+    const ip=s.cameras.ipad&&s.cameras.ipad.age!==null&&s.cameras.ipad.age<5,f=$('ipadfig');
+    if(ip&&f.style.display==='none'){$('ipadimg').src='/stream/ipad';f.style.display=''}
+    if(!ip&&f.style.display!=='none'){$('ipadimg').removeAttribute('src');f.style.display='none'}
+    if(s.note&&s.note!==tick.note){tick.note=s.note;say(s.note,s.note_bad)}
+  }catch(e){el.textContent='Page lost contact with the Jetson';el.className='bad'}
+}
+setInterval(tick,700);tick();
+document.addEventListener('keydown',e=>{
+  if(!enabled||!idle||e.repeat||e.metaKey||e.ctrlKey||e.altKey)return;
+  const k={ArrowUp:[0,-1,0],ArrowDown:[0,1,0],ArrowLeft:[1,0,0],ArrowRight:[-1,0,0],w:[0,0,1],s:[0,0,-1]}[e.key];
+  if(k){e.preventDefault();jog(...k)}
+  else if(e.key==='o')post('/api/gripper',{to:'a'});
+  else if(e.key==='c')post('/api/gripper',{to:'b'});
+});
+</script></body></html>

@@ -1,0 +1,118 @@
+{
+ "pill": {
+  "aim_bias_mm": "[1.1, 1.4]",
+  "aim_fix_mm": "",
+  "batch": "n1-rules",
+  "board_x": 251.6,
+  "board_y": -79.2,
+  "clock_start": "17:40:34",
+  "close_cnn_conf": "",
+  "closed": true,
+  "cnn_conf": "",
+  "compartment": "round",
+  "deep_mm": 0.0,
+  "delivered": true,
+  "grip_mm": 8.0,
+  "grip_unreadable": false,
+  "hand_turn_deg": 0.0,
+  "held": true,
+  "kind": "round",
+  "land_mm": 1.8,
+  "lies_deg": 65.9,
+  "long_px": 101.1,
+  "moved_since_survey_mm": 0.5,
+  "named_close": "round",
+  "named_close_cnn": "",
+  "named_close_rules": "round",
+  "named_cnn": "",
+  "named_survey": "round",
+  "namer": "rules",
+  "note": "",
+  "pick_x": 252.7,
+  "pick_y": -71.6,
+  "pill_id": "20261210-174034",
+  "redness": 6.0,
+  "seconds": 22.2,
+  "setup": "tower on; namer rules; namer comparison 1 of 4; fresh board 16 pills (4 each); lamp and room light on; camera re-aimed and fitted; standing aim correction; softgels across width",
+  "short_px": 86.2,
+  "slot": 5
+ },
+ "steps": [
+  {
+   "step": "second look",
+   "start_s": 0.0,
+   "end_s": 3.77,
+   "clock_end": "17:40:38",
+   "pill_xy": [
+    251.6,
+    -79.2
+   ],
+   "kind": "round",
+   "turn_to": 0.0
+  },
+  {
+   "step": "go over pill, hand turned",
+   "start_s": 3.77,
+   "end_s": 5.97,
+   "clock_end": "17:40:40"
+  },
+  {
+   "step": "lower",
+   "start_s": 5.97,
+   "end_s": 7.31,
+   "clock_end": "17:40:41"
+  },
+  {
+   "step": "close",
+   "start_s": 7.31,
+   "end_s": 8.6,
+   "clock_end": "17:40:42"
+  },
+  {
+   "step": "lift and check grip",
+   "start_s": 8.6,
+   "end_s": 11.54,
+   "clock_end": "17:40:45",
+   "grip_mm": 8.0,
+   "held": true
+  },
+  {
+   "step": "grip reading at travel height (record only)",
+   "start_s": 11.54,
+   "end_s": 11.54,
+   "clock_end": "",
+   "grip_mm": 8.3
+  },
+  {
+   "step": "rise",
+   "start_s": 11.54,
+   "end_s": 13.13,
+   "clock_end": "17:40:47"
+  },
+  {
+   "step": "carry",
+   "start_s": 13.13,
+   "end_s": 17.79,
+   "clock_end": "17:40:52"
+  },
+  {
+   "step": "lower into compartment",
+   "start_s": 17.79,
+   "end_s": 19.59,
+   "clock_end": "17:40:53",
+   "grip_mm": 7.6
+  },
+  {
+   "step": "release",
+   "start_s": 19.59,
+   "end_s": 20.44,
+   "clock_end": "17:40:54"
+  },
+  {
+   "step": "rise from tray",
+   "start_s": 20.44,
+   "end_s": 22.22,
+   "clock_end": "17:40:56"
+  }
+ ]
+}

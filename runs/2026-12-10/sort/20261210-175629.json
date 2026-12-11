@@ -1,0 +1,46 @@
+{
+ "pill": {
+  "aim_fix_mm": "",
+  "batch": "n1c-leftovers",
+  "board_x": 181.9,
+  "board_y": -29.2,
+  "clock_start": "17:56:29",
+  "close_cnn_conf": "",
+  "closed": false,
+  "cnn_conf": "",
+  "compartment": "",
+  "delivered": false,
+  "grip_mm": "",
+  "grip_unreadable": "",
+  "hand_turn_deg": "",
+  "held": false,
+  "kind": "softgel",
+  "land_mm": "",
+  "lies_deg": -9.7,
+  "long_px": 122.5,
+  "moved_since_survey_mm": 2.1,
+  "named_close": "unknown",
+  "named_close_cnn": "",
+  "named_close_rules": "unknown",
+  "named_cnn": "",
+  "named_survey": "softgel",
+  "namer": "rules",
+  "note": "not recognised in the second look",
+  "pick_x": "",
+  "pick_y": "",
+  "pill_id": "20261210-175629",
+  "redness": 2.0,
+  "seconds": 6.6,
+  "setup": "tower on; namer rules; nudge on; test of new rules on the pills left by n1: reach 172.5, off-centre grip on long tablets, shadow-free outlines, nudge; close-check correction capped at reach",
+  "short_px": 72.2,
+  "slot": ""
+ },
+ "steps": [
+  {
+   "step": "look: not recognised in the second look",
+   "start_s": 0.0,
+   "end_s": 6.61,
+   "clock_end": "17:56:35"
+  }
+ ]
+}
